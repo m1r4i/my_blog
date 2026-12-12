@@ -27,6 +27,12 @@ export async function getStaticPaths() {
   };
 }
 
+const markdownComponents = {
+  table: ({ children }) => (
+    <div className="table-scroll"><table>{children}</table></div>
+  ),
+};
+
 const Post = ({ frontMatter, content }) => {
   return (
     <>
@@ -40,8 +46,8 @@ const Post = ({ frontMatter, content }) => {
             <h2 className="text-lg font-semibold leading-8 text-indigo-600">{frontMatter.category}</h2>
             <p className="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">{frontMatter.title}</p>
             <p className="mx-auto mt-1 max-w-2xl text-lg leading-8 text-gray-600">{frontMatter.date}</p>
-            <div className="mx-auto mt-6 max-w-4xl text-lg leading-8 text-left">
-              <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeRaw]}>{content}</ReactMarkdown>
+            <div className="mx-auto mt-6 max-w-4xl text-lg leading-8 text-left markdown-body">
+              <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeRaw]} components={markdownComponents}>{content}</ReactMarkdown>
             </div>
           </div>
         </div>

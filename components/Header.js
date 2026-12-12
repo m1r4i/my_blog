@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faGithub, faTwitter } from '@fortawesome/free-brands-svg-icons';
+import { faGithub } from '@fortawesome/free-brands-svg-icons';
 
 const Header = () => {
   return (
@@ -21,11 +21,6 @@ const Header = () => {
             </a>
           </Link>
           <div className="flex items-center gap-4">
-            <Link href="https://twitter.com/mlr4i" target="_blank" legacyBehavior>
-              <a className="text-sky-500 hover:text-sky-600 transition">
-                <FontAwesomeIcon icon={faTwitter} size="lg" />
-              </a>
-            </Link>
             <Link href="https://github.com/m1r4i" target="_blank" legacyBehavior>
               <a className="text-gray-600 hover:text-gray-800 transition">
                 <FontAwesomeIcon icon={faGithub} size="lg" />
