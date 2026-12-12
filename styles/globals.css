@@ -72,6 +72,29 @@ body,
     opacity: 0.5;
   }
 
+  .mt-6 table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14px;
+  }
+
+  .mt-6 th,
+  .mt-6 td {
+    border: 1px solid #d1d5db;
+    padding: 8px 12px;
+    text-align: left;
+  }
+
+  .mt-6 th {
+    background-color: #f3f4f6;
+    font-weight: 600;
+  }
+
+  .mt-6 tr:hover {
+    background-color: #f9fafb;
+  }
+
   .mt-6 ul {
     display: flex;
     flex-direction: column;
