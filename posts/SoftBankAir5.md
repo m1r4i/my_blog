@@ -10,7 +10,7 @@ SoftBank Air 6がOpenWrt化可能なのは知っていましたが，高くて�
 さらに面白いことにSIMのモデムの方にも独立したLinuxが載っていてCPUなどのリソースも全く別となっている様でした．  
 メインの筐体とは内部でUSBとPCIeで接続されています．  
 簡単な概要は以下に:  
-<small>※カーネル/OSは入れ替え後のもの</small>  
+※カーネル/OSは入れ替え後のもの  
 ## ホスト側  
 | 項目 | スペック |
 | --- | --- |
@@ -39,7 +39,7 @@ SoftBank Air 6がOpenWrt化可能なのは知っていましたが，高くて�
 | LED チャンネル | 11 チャンネル（`blue:indicator-1/2/3`, `red:indicator-1`, `blue/green/red:mobile`, `green/red:sim`, `green:status`, `green:wlan`） |
 
 ## モデム側（Qualcomm SDX55・ホストとは独立)
-<small>※最初からファームウェアとしてLinuxが積まれていた</small>  
+※最初からファームウェアとしてLinuxが積まれていた  
 | 項目 | スペック |
 | --- | --- |
 | プラットフォーム / Model | `Qualcomm Technologies, Inc. SDXPRAIRIE MTP V2 (LE-CPE)` |
