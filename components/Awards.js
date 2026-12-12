@@ -8,6 +8,9 @@ const Awards = () => {
         <div className="max-w-5xl mx-auto px-6 mt-5">
             <h2 className="text-2xl font-semibold mb-4">🏆 Awards</h2>
             <ul className="space-y-3">
+                <li>🏆 2026年度 圧縮王学内コンテスト 銅賞 - HAL大阪</li>
+                <li>🏆 2025年度 就職作品タイトル画面学内コンテスト 技術力賞 - HAL大阪</li>
+                <li>🏆 2025年度 HAL EVENT WEEK 意欲賞 - HAL大阪</li>
                 <li>🏆 2025年度 夏の3Dゲーム学内コンテスト 技術賞 - HAL大阪</li>
                 <li>🏆 Indie Games Contest 学生選手権2024 優秀賞 - コナミデジタルエンターテイメント</li>
                 <li>🏆 ゲームクリエイター甲子園2024 総合賞 佳作 - ゲームクリエイターズギルド</li>
